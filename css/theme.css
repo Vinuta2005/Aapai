@@ -1,0 +1,134 @@
+:root {
+  --primary: #2563eb;
+  --primary-dark: #1d4ed8;
+  --dark: #0f172a;
+  --text: #0f172a;
+  --text-muted: #64748b;
+  --border: #e2e8f0;
+  --bg-soft: #f0f4ff;
+  --white: #ffffff;
+  --shadow-card: 0 12px 40px rgba(15, 23, 42, 0.08);
+}
+
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  padding: 0 5%;
+  background: rgba(255, 255, 255, 0.92);
+  backdrop-filter: blur(12px);
+  box-shadow: 0 2px 20px rgba(0, 0, 0, 0.06);
+}
+
+.site-header-inner {
+  max-width: 1200px;
+  margin: 0 auto;
+  height: 72px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.site-logo {
+  font-size: 28px;
+  font-weight: 800;
+  text-decoration: none;
+  color: var(--dark);
+  letter-spacing: -0.5px;
+}
+
+.site-logo span { color: var(--primary); }
+
+.site-nav a {
+  text-decoration: none;
+  color: var(--text-muted);
+  font-weight: 600;
+  font-size: 14px;
+  margin-left: 24px;
+  transition: color 0.2s;
+}
+
+.site-nav a:hover { color: var(--primary); }
+
+.service-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.hero-slider-home {
+  position: relative;
+  height: 420px;
+  overflow: hidden;
+}
+
+.hero-slider-home .slide {
+  position: absolute;
+  inset: 0;
+  opacity: 0;
+  transition: opacity 1s ease;
+}
+
+.hero-slider-home .slide.active {
+  opacity: 1;
+  z-index: 1;
+}
+
+.hero-slider-home .slide img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.hero-slider-home .overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(90deg, rgba(15, 23, 42, 0.85), rgba(37, 99, 235, 0.35));
+  z-index: 2;
+}
+
+.hero-slider-home .caption {
+  position: absolute;
+  left: 8%;
+  top: 50%;
+  transform: translateY(-50%);
+  z-index: 3;
+  color: #fff;
+  max-width: 520px;
+}
+
+.hero-slider-home .caption h2 {
+  font-size: clamp(28px, 4vw, 44px);
+  font-weight: 800;
+  margin-bottom: 10px;
+}
+
+.hero-slider-home .caption p {
+  font-size: 16px;
+  opacity: 0.9;
+  line-height: 1.6;
+}
+
+.hero-dots {
+  position: absolute;
+  bottom: 20px;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 4;
+  display: flex;
+  gap: 8px;
+}
+
+.hero-dots span {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.4);
+  cursor: pointer;
+}
+
+.hero-dots span.active {
+  background: #fff;
+  width: 24px;
+  border-radius: 4px;
+}
